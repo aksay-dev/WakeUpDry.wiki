@@ -9,7 +9,7 @@
 
 ### Версии Enuflex:
 
-* [Enufkex 001](https://github.com/aksay-dev/Enuflex/wiki) - проводная версия
+* [Enuflex 001](https://github.com/aksay-dev/Enuflex/wiki) - проводная версия
 * [Enufkex 002](https://github.com/aksay-dev/Enuflex/wiki) - первая беспроводная беспроводная версия
 * [Enufkex v0.1.0](https://github.com/aksay-dev/Enuflex/wiki) - версия на звуковых волнах
 * [Enufkex v0.2.0](https://github.com/aksay-dev/Enuflex/wiki) - версия на радиоволнах в диапазоне вещания FM-радио
