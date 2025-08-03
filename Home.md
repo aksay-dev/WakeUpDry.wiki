@@ -11,8 +11,6 @@
 
 ### Галерея
 
-* [Enuflex 001](https://github.com/aksay-dev/Enuflex/wiki)
-* [Enuflex 002](https://github.com/aksay-dev/Enuflex/wiki)
 * [Enuflex v0.1.0](https://github.com/aksay-dev/Enuflex/wiki)
 * [Enuflex v0.2.0](https://github.com/aksay-dev/Enuflex/wiki)
 * [Enuflex v0.3.0](https://github.com/aksay-dev/Enuflex/wiki)
