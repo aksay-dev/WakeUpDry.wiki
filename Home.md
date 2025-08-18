@@ -20,7 +20,7 @@ WakeUpDry
 
 ### Конкуренты
 
-* [Рынок энурезных будильников](https://github.com/aksay-dev/WakeUpDry/wiki)
+* [Рынок энурезных будильников](https://github.com/aksay-dev/WakeUpDry/wiki/Market-Analysis)
 * [Сравнительные характеристики](https://github.com/aksay-dev/WakeUpDry/wiki)
 * [Обследование китайских энурезных будильников](https://github.com/aksay-dev/WakeUpDry/wiki)
 
