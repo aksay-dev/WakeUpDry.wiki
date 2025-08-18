@@ -4,9 +4,9 @@
 ***
 
 WakeUpDry  
-* [WakeUpDry v0.1.0](https://github.com/aksay-dev/WakeUpDry/wiki)
-* [WakeUpDry v0.2.0](https://github.com/aksay-dev/WakeUpDry/wiki)
-* [WakeUpDry v0.3.0](https://github.com/aksay-dev/WakeUpDry/wiki)
+* [WakeUpDry v0.1.0](https://github.com/aksay-dev/WakeUpDry/wiki/WakeUpDry-v0.1.0)
+* [WakeUpDry v0.2.0](https://github.com/aksay-dev/WakeUpDry/wiki/WakeUpDry-v0.2.0)
+* [WakeUpDry v0.3.0](https://github.com/aksay-dev/WakeUpDry/wiki/WakeUpDry-v0.3.0)
 
 ***
 
