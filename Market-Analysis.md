@@ -144,84 +144,18 @@
 </li>
 </ol>
 <hr>
-<p>Если вам нужен более детальный обзор функционала (например: вибрация, мобильные приложения, энергонезависимость), или же таблица сравнения конкурентов с характеристиками — сообщите, и я дополню!</p>
+
 <hr></body></html><!--EndFragment-->
 </body>
-</html>Ниже представлен расширенный анализ **мирового рынка энурезных (ночных) будильников** с акцентом на Китай, Индию и прочие регионы. Включены примеры конкурентов, ориентировочные цены и ключевые особенности устройств, подтверждённые источниками.
 
 ---
 
-## 1. Общие рыночные тренды
-
-* Глобальный рынок детских будильников от энуреза (bedwetting alarm for kids) в 2024 году оценивался примерно в **120 млн долл. США**, с прогнозом роста до **300 млн долл. к 2033 году** (среднегодовой темп роста CAGR ≈ 10.5 %) ([[LinkedIn](https://www.linkedin.com/pulse/bedwetting-alarm-kids-market-trends-report-bmtbe?utm_source=chatgpt.com)][1]).
-* Цены на устройства варьируются в широком диапазоне: от **≈ \$9** до **\$390**, преобладают бюджетные предложения в диапазоне **\$8.65–\$84.92** (61 % предложений) ([[Alibaba](https://www.alibaba.com/showroom/diaper-with-alarm.html?utm_source=chatgpt.com)][2]).
-
----
-
-## 2. Китай
-
-### a) Оптовые предложения от производителей
-
-На платформе Made‑in‑China доступно несколько типов устройств:
-
-* **TXQ‑02 Wireless Bedwetting Alarm**: беспроводной, три режима, отслеживание ночной мочи, съемный дизайн — примерно **US \$13–14** за штуку (MOQ 2) ([[Made in China](https://www.made-in-china.com/products-search/hot-china-products/Bedwetting_Alarm.html?utm_source=chatgpt.com)][3]).
-* **Rechargeable Potty Training Watch Bedwetting Alarm**: наручный будильник, доработка для сантехники, кнопочная батарея — около **US \$6.7** при MOQ 1000 ([[Made in China](https://www.made-in-china.com/products-search/hot-china-products/Bedwetting_Alarm.html?utm_source=chatgpt.com)][3]).
-* **Wireless USB Rechargeable Bedwetting Alarm System**: около **US \$13.16** (MOQ 1000) ([[Made in China](https://www.made-in-china.com/products-search/hot-china-products/Bedwetting_Alarm.html?utm_source=chatgpt.com)][3]).
-
-### b) Alibaba – широкий выбор
-
-* **Smart Urine Sensor Wireless Enuresis Alarm** (OEM, Китай): около **\$15.50** при заказе 3–99 шт.; при больших партиях цена снижается до **\$9.90** и ниже ([[Alibaba](https://www.alibaba.com/product-detail/Smart-Urine-Sensor-Wireless-Bedwetting-and_1600785369519.html?utm_source=chatgpt.com)][4]).
-* Общие ценовые диапазоны на беспроводные энурезные будильники: **\$9.90–18.50** (MOQ 50) ([[Alibaba](https://www.alibaba.com/showroom/enuresis-alarm-wireless.html?utm_source=chatgpt.com)][5]).
-
----
-
-## 3. Индия
-
-* Продукт **Wet‑Stop 3 Bedwetting Enuresis Alarm** на платформе Ubuy India представлен в нескольких вариантах (Blue, Green, Pink). Цена колеблется около **INR 4402–5939** (≈ \$53–\$72 по текущему курсу) ([[Ubuy India](https://www.ubuy.co.in/brand/wet-stop?srsltid=AfmBOoo7aDaYp6O7opee2QN7L0f4nIL6H1TU-xGpxRIc9QLiaXbMyyyK&utm_source=chatgpt.com)][6]).
-* Также доступен вариант **Wet‑Stop 3 Цветной (Alarm + Waterproof Bed Pad)** в комплекте за **INR 6049** ([[Ubuy India](https://www.ubuy.co.in/brand/wet-stop?srsltid=AfmBOoo7aDaYp6O7opee2QN7L0f4nIL6H1TU-xGpxRIc9QLiaXbMyyyK&utm_source=chatgpt.com)][6]).
-* В Индии также присутствует устройство **Shield Prime Bedwetting Enuresis Alarm** с громким звуком, светом и вибрацией. Цена — **₹14 500** (\~\$176), с учётом таможенных и прочих включённых сборов ([[cart2india.com](https://www.cart2india.com/bedwetting-monitors/shield-prime-bedwetting-enuresis-alarm-for-boys-and-girls-with-loud-tone-light-and-vibration-best-bedwetting-alarm-for-deep-sleepers-to-stop-nighttime-bedwetting-v2-blue/00000000004353839508?srsltid=AfmBOoppC_1xIS2vcrzlvI9EbqLn8q5654fadYBFoBeRPHpW3cWQSl74&utm_source=chatgpt.com)][7]).
-
----
-
-## 4. Другие регионы (США, eBay)
-
-* На eBay можно найти устройства с сенсорным датчиком и сигналом по цене примерно **\$18.80** за штуку (включая доставку) ([[eBay](https://www.ebay.com/itm/325906348202?utm_source=chatgpt.com)][8]).
-* На eBay также встречается **Wet‑Stop 3 Bedwetting Alarm** с ценой **\$29.74** (с учётом скидки) ([[eBay](https://www.ebay.com/itm/297499678984?utm_source=chatgpt.com)][9]).
-
----
-
-## 5. Сравнительная таблица (ориентировочно)
-
-| Регион / Платформа        | Пример устройства         | Цена (≈)                  | Особенности                               |
-| ------------------------- | ------------------------- | ------------------------- | ----------------------------------------- |
-| Китай (Made‑in‑China)     | TXQ-02                    | \$13–14                   | Wireless, режимы, простая конструкция     |
-| Китай (Made‑in‑China)     | Rechargeable Watch Alarm  | \$6.7 (при MOQ 1000)      | Наручная форма, кнопочная батарея         |
-| Китай (Alibaba)           | Smart Urine Sensor Alarm  | \$9.90–15.50              | OEM, беспроводной, масштабная закупка     |
-| Индия (Ubuy)              | Wet‑Stop 3                | INR 4402–5939 (\~\$53–72) | Популярный бренд, разные цвета            |
-| Индия (Cart2India)        | Shield Prime              | ₹14 500 (\~\$176)         | Звук, свет, вибрация, премиальный сегмент |
-| США / международные сайты | Базовые eBay awake-alarms | \$18.80–29.74             | Базовые устройства, доставка в цену       |
-
----
-
-## 6. Выводы и рекомендации
-
-1. **Китай** остаётся главным производственным хабом с оптовыми ценами, начинающимися от **\$6–10**, что идеально для B2B или брендов, ориентированных на доступность.
-2. **Индийский рынок** предлагает импортные бренды в диапазоне **\$50–180**, с заметным разбросом в цене в зависимости от функций и покрытия.
-3. **Глобальная тенденция** — большая часть предложений располагается в сегменте **\$9–85**, с опцией для premium-устройств выше **\$150** ([[Alibaba](https://www.alibaba.com/showroom/enuresis-alarm-wireless.html?utm_source=chatgpt.com)][5], [[Made in China](https://www.made-in-china.com/products-search/hot-china-products/Bedwetting_Alarm.html?utm_source=chatgpt.com)][3], [[Alibaba](https://www.alibaba.com/showroom/diaper-with-alarm.html?utm_source=chatgpt.com)][2], [[Ubuy India](https://www.ubuy.co.in/brand/wet-stop?srsltid=AfmBOoo7aDaYp6O7opee2QN7L0f4nIL6H1TU-xGpxRIc9QLiaXbMyyyK&utm_source=chatgpt.com)][6]).
-4. Возможна стратегия занять нишу **"среднего сегмента"**: добавить локальные аксессуары, поддержку, сервис и продаваться в диапазоне **\$60–100**, опираясь на доступное производство и более качественное позиционирование.
-
----
-
-Если вам нужен более детальный обзор функционала (например: вибрация, мобильные приложения, энергонезависимость), или же таблица сравнения конкурентов с характеристиками — сообщите, и я дополню!
-
----
-
-[1]: https://www.linkedin.com/pulse/bedwetting-alarm-kids-market-trends-report-bmtbe?utm_source=chatgpt.com "Bedwetting Alarm for Kids Market Trends Report"
-[2]: https://www.alibaba.com/showroom/diaper-with-alarm.html?utm_source=chatgpt.com "Diaper with Alarm - Smart Baby Diapers for Bedwetting"
-[3]: https://www.made-in-china.com/products-search/hot-china-products/Bedwetting_Alarm.html?utm_source=chatgpt.com "Bedwetting Alarm"
-[4]: https://www.alibaba.com/product-detail/Smart-Urine-Sensor-Wireless-Bedwetting-and_1600785369519.html?utm_source=chatgpt.com "Smart Urine Sensor Wireless Bedwetting and Enuresis ..."
-[5]: https://www.alibaba.com/showroom/enuresis-alarm-wireless.html?utm_source=chatgpt.com "Enuresis Alarm Wireless(115+)"
-[6]: https://www.ubuy.co.in/brand/wet-stop?srsltid=AfmBOoo7aDaYp6O7opee2QN7L0f4nIL6H1TU-xGpxRIc9QLiaXbMyyyK&utm_source=chatgpt.com "Buy Wet Stop Products Online at Best Prices in India"
-[7]: https://www.cart2india.com/bedwetting-monitors/shield-prime-bedwetting-enuresis-alarm-for-boys-and-girls-with-loud-tone-light-and-vibration-best-bedwetting-alarm-for-deep-sleepers-to-stop-nighttime-bedwetting-v2-blue/00000000004353839508?srsltid=AfmBOoppC_1xIS2vcrzlvI9EbqLn8q5654fadYBFoBeRPHpW3cWQSl74&utm_source=chatgpt.com "Shield Prime Bedwetting Enuresis Alarm for Boys and Girls ..."
-[8]: https://www.ebay.com/itm/325906348202?utm_source=chatgpt.com "Wet Incontinence Enuresis Alarm Bedwetting Pad ..."
-[9]: https://www.ebay.com/itm/297499678984?utm_source=chatgpt.com "Wet-Stop 3 Bedwetting Enuresis Alarm w/Loud Sound & Strong ..."
+1: https://www.linkedin.com/pulse/bedwetting-alarm-kids-market-trends-report-bmtbe?utm_source=chatgpt.com "Bedwetting Alarm for Kids Market Trends Report"  
+2: https://www.alibaba.com/showroom/diaper-with-alarm.html?utm_source=chatgpt.com "Diaper with Alarm - Smart Baby Diapers for Bedwetting"  
+3: https://www.made-in-china.com/products-search/hot-china-products/Bedwetting_Alarm.html?utm_source=chatgpt.com "Bedwetting Alarm"  
+4: https://www.alibaba.com/product-detail/Smart-Urine-Sensor-Wireless-Bedwetting-and_1600785369519.html?utm_source=chatgpt.com "Smart Urine Sensor Wireless Bedwetting and Enuresis ..."  
+5: https://www.alibaba.com/showroom/enuresis-alarm-wireless.html?utm_source=chatgpt.com "Enuresis Alarm Wireless(115+)"  
+6: https://www.ubuy.co.in/brand/wet-stop?srsltid=AfmBOoo7aDaYp6O7opee2QN7L0f4nIL6H1TU-xGpxRIc9QLiaXbMyyyK&utm_source=chatgpt.com "Buy Wet Stop Products Online at Best Prices in India"  
+7: https://www.cart2india.com/bedwetting-monitors/shield-prime-bedwetting-enuresis-alarm-for-boys-and-girls-with-loud-tone-light-and-vibration-best-bedwetting-alarm-for-deep-sleepers-to-stop-nighttime-bedwetting-v2-blue/00000000004353839508?srsltid=AfmBOoppC_1xIS2vcrzlvI9EbqLn8q5654fadYBFoBeRPHpW3cWQSl74&utm_source=chatgpt.com "Shield Prime Bedwetting Enuresis Alarm for Boys and Girls ..."  
+8: https://www.ebay.com/itm/325906348202?utm_source=chatgpt.com "Wet Incontinence Enuresis Alarm Bedwetting Pad ..."  
+9: https://www.ebay.com/itm/297499678984?utm_source=chatgpt.com "Wet-Stop 3 Bedwetting Enuresis Alarm w/Loud Sound & Strong ..."  
