@@ -25,3 +25,8 @@ WakeUpDry
 * [Обследование китайских энурезных будильников](https://github.com/aksay-dev/WakeUpDry/wiki)
 
 ---
+
+### Имя бренда
+
+[Рассуждения на тему наименования бренда](https://github.com/aksay-dev/WakeUpDry/wiki/Brand-Name)  
+
